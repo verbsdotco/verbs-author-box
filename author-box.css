@@ -21,3 +21,20 @@
 .verbs-author-box .verbs-author-box__bio {
   margin: .45rem 0 0;
 }
+
+.verbs-author-box__profile {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(.625rem, 3vw, 1rem);
+  margin-top: .75rem;
+}
+
+.verbs-author-box img.verbs-author-box__portrait {
+  flex: none;
+  inline-size: clamp(3rem, 12vw, 5rem);
+  block-size: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0;
+}
