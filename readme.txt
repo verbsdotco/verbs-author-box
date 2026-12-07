@@ -4,7 +4,7 @@ Tags: author box, author bio, byline
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -24,6 +24,10 @@ The box appears on individual posts. Choose an optional author portrait from the
 4. To show a portrait, choose a photo under Verbs Author Box and save the profile. A site administrator can set the portrait for an author who cannot access the Media Library.
 
 == Changelog ==
+
+= 1.2.0 =
+* Add site-specific public profile links and ProfilePage structured data on block-theme author archives.
+* Refine the author card spacing and alignment.
 
 = 1.1.0 =
 * Added optional author portraits from the Media Library.
